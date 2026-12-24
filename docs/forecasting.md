@@ -2,7 +2,7 @@
 
 Checks each sales forecast against what the customer actually said.
 
-**Tools:** Spyne AI. AI conversation analysis, CRM, Slack
+**Tools:** AI conversation analysis, CRM, Slack
 
 ## The problem
 

@@ -2,7 +2,7 @@
 
 One CRM from first form fill to deal, with the routine work automated.
 
-**Tools:** Spyne AI. HubSpot, Slack
+**Tools:** HubSpot, Slack
 
 ## The problem
 
